@@ -145,7 +145,7 @@ export default function App() {
         <div className="topbar-inner">
           <a className="brand" href="#home" onClick={reset}>
             <span className="brand-mark"><MoonStar size={22} strokeWidth={1.7} /></span>
-            <span className="brand-copy"><strong>night<span>star</span></strong><small>Wi3e's Kennel</small></span>
+            <span className="brand-copy"><strong>Manga<span>kennel</span></strong><small>Wi3e's Kennel</small></span>
           </a>
 
           <form className="search-bar" onSubmit={submitSearch} role="search">
